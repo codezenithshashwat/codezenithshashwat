@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=header&text=Shashwat%20Trivedi&fontSize=42&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Software+Developer+%F0%9F%9A%80;Distributed+Systems+Engineer+%E2%9A%A1;ML+%2F+AI+Enthusiast+%F0%9F%A7%A0;500%2B+DSA+Problems+Solved+%F0%9F%8E%AF;Always+Building%2C+Always+Learning+%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Software+Developer+%F0%9F%9A%80;Distributed+Systems+Engineer+%E2%9A%A1;ML+%2F+AI+Enthusiast+%F0%9F%A7%A0;Open+Source+Contributor+%F0%9F%8C%9F;Always+Building%2C+Always+Learning+%F0%9F%94%A5" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -11,7 +11,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shashwat-trivedi1564)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codezenithshashwat)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shashwattrivedi.156@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
 
 </div>
 
@@ -25,7 +24,7 @@ Hi 👋, I'm **Shashwat Trivedi** — a Third Year **Computer Science undergrad 
 
 🧠 On the **AI/ML** side, I build and train deep learning models using **TensorFlow, Keras, and OpenCV** — with hands-on experience in **CNNs, Transfer Learning, and Feature Engineering** applied to real-world datasets.
 
-🛠️ I'm deeply rooted in **CS fundamentals** — System Design, DSA, DBMS, OS, and Computer Networks — and actively sharpen my problem-solving edge with **500+ solved problems** across LeetCode, CodeChef, and Codeforces.
+🛠️ I'm deeply rooted in **CS fundamentals** — System Design, DSA, DBMS, OS, and Computer Networks — and continuously sharpen my problem-solving skills across competitive programming platforms.
 
 🌐 Beyond code, I **mentor peers in DSA and interview prep** as a **Training & Placement Coordinator** at SGSITS, and drive technical initiatives through the **Computer Club** — hackathons, workshops, and more.
 
@@ -101,18 +100,6 @@ Hi 👋, I'm **Shashwat Trivedi** — a Third Year **Computer Science undergrad 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=codezenithshashwat&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 </div>
-
----
-
-## 🏆 Highlights
-
-| 🎯 Achievement | Details |
-|---|---|
-| 🧩 500+ DSA Problems | LeetCode · CodeChef · Codeforces · GFG |
-| 🎓 JEE Advanced AIR 17,407 | 97 Percentile JEE Mains · 98.47 Percentile MHT-CET |
-| 🥇 AIR 50 · National Creative Olympiad | Top 50 nationally |
-| 📜 NPTEL Silver Elite | AI: Search Methods — IIT Madras |
-| 📜 NPTEL Elite | DBMS — IIT Kharagpur |
 
 ---
 
