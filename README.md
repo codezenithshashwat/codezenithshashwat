@@ -87,31 +87,5 @@ Hi 👋, I'm **Shashwat Trivedi** — a Third Year **Computer Science undergrad 
 ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
----
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=codezenithshashwat&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=codezenithshashwat&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=codezenithshashwat&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
-
----
-
-### 🔝 Top Contributed Repos
-![](https://github-contributor-stats.vercel.app/api?username=codezenithshashwat&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true)
-
----
-
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=codezenithshashwat&label=Profile%20Views&icon=5&color=6&pretty=true)](https://visitcount.itsvg.in)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
-
-</div>
